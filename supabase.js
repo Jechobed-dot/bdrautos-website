@@ -1,5 +1,3 @@
-alert(typeof window.supabase);
-alert("supabase.js is running");
 if (!window.supabase) {
     alert("supabase library did not load.");
 } else {
