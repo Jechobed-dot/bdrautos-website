@@ -1,4 +1,3 @@
-alert(typeof window.supabaseClient);
 const loginForm = document.getElementById("admin-login-form");
 const message = document.getElementById("login-message");
 
