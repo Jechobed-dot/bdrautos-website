@@ -1,0 +1,305 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add Vehicle | BDR Autos</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+            font-family: "Times New Roman", serif;
+        }
+
+        body {
+            margin: 0;
+            padding: 30px 15px;
+            background: #eef2f6;
+            color: #263445;
+        }
+
+        .container {
+            max-width: 650px;
+            margin: auto;
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+        }
+
+        h1 {
+            color: #173b67;
+        }
+
+        label {
+            display: block;
+            margin: 18px 0 7px;
+        }
+
+        input, select, textarea {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            font-size: 16px;
+        }
+
+        button {
+            margin-top: 22px;
+            padding: 13px 22px;
+            background: #173b67;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <h1>Add New Vehicle</h1>
+        <p>Enter the details of the vehicle you want to add.</p>
+
+        <form id="vehicle-form">
+
+            <label>Brand</label>
+            <select id="brand" required>
+                <option value="">Select brand</option>
+                <option value="Toyota">Toyota</option>
+                <option value="Lexus">Lexus</option>
+                <option value="Mercedes-Benz">Mercedes-Benz</option>
+                <option value="BMW">BMW</option>
+                <option value="Range Rover">Range Rover</option>
+                <option value="Porsche">Porsche</option>
+                <option value="Honda">Honda</option>
+                <option value="Hyundai">Hyundai</option>
+                <option value="Kia">Kia</option>
+                <option value="Audi">Audi</option>
+                <option value="Ford">Ford</option>
+                <option value="Nissan">Nissan</option>
+                <option value="Volkswagen">Volkswagen</option>
+                <option value="Other">Other</option>
+            </select>
+
+            <label>Model</label>
+            
+            <label>Model</label>
+            <select id="model" required>
+                <option value="">Select model</option>
+
+                <optgroup label="Toyota">
+                    <option>Camry</option>
+                    <option>Corolla</option>
+                    <option>RAV4</option>
+                    <option>Highlander</option>
+                    <option>Land Cruiser</option>
+                    <option>Land Cruiser Prado</option>
+                    <option>Hilux</option>
+                    <option>Venza</option>
+                    <option>Avalon</option>
+                    <option>Fortuner</option>
+                    <option>4Runner</option>
+                    <option>Yaris</option>
+                    <option>Avensis</option>
+                    <option>Sequoia</option>
+                    <option>Sienna</option>
+                    <option>Hiace</option>
+                </optgroup>
+
+                <optgroup label="Lexus">
+                    <option>RX</option>
+                    <option>NX</option>
+                    <option>ES</option>
+                    <option>IS</option>
+                    <option>LS</option>
+                    <option>GX</option>
+                    <option>LX</option>
+                    <option>UX</option>
+                    <option>GS</option>
+                    <option>RC</option>
+                    <option>LC</option>
+                </optgroup>
+
+                <optgroup label="Mercedes-Benz">
+                    <option>A-Class</option>
+                    <option>C-Class</option>
+                    <option>E-Class</option>
+                    <option>S-Class</option>
+                    <option>CLA</option>
+                    <option>CLS</option>
+                    <option>GLA</option>
+                    <option>GLB</option>
+                    <option>GLC</option>
+                    <option>GLE</option>
+                    <option>GLS</option>
+                    <option>G-Class</option>
+                    <option>V-Class</option>
+                </optgroup>
+
+                <optgroup label="BMW">
+                    <option>1 Series</option>
+                    <option>2 Series</option>
+                    <option>3 Series</option>
+                    <option>4 Series</option>
+                    <option>5 Series</option>
+                    <option>6 Series</option>
+                    <option>7 Series</option>
+                    <option>8 Series</option>
+                    <option>X1</option>
+                    <option>X2</option>
+                    <option>X3</option>
+                    <option>X4</option>
+                    <option>X5</option>
+                    <option>X6</option>
+                    <option>X7</option>
+                    <option>Z4</option>
+                </optgroup>
+
+                <optgroup label="Range Rover">
+                    <option>Range Rover Vogue</option>
+                    <option>Range Rover Sport</option>
+                    <option>Range Rover Velar</option>
+                    <option>Range Rover Evoque</option>
+                    <option>Defender</option>
+                    <option>Discovery</option>
+                    <option>Discovery Sport</option>
+                </optgroup>
+
+                <optgroup label="Porsche">
+                    <option>Cayenne</option>
+                    <option>Macan</option>
+                    <option>Panamera</option>
+                    <option>911</option>
+                    <option>718 Cayman</option>
+                    <option>718 Boxster</option>
+                    <option>Taycan</option>
+                </optgroup>
+
+                <optgroup label="Honda">
+                    <option>Accord</option>
+                    <option>Civic</option>
+                    <option>CR-V</option>
+                    <option>HR-V</option>
+                    <option>Pilot</option>
+                    <option>Odyssey</option>
+                    <option>Fit</option>
+                    <option>City</option>
+                </optgroup>
+
+                <optgroup label="Hyundai">
+                    <option>Elantra</option>
+                    <option>Sonata</option>
+                    <option>Tucson</option>
+                    <option>Santa Fe</option>
+                    <option>Palisade</option>
+                    <option>Accent</option>
+                    <option>Venue</option>
+                    <option>Kona</option>
+                </optgroup>
+
+                <optgroup label="Kia">
+                    <option>Sportage</option>
+                    <option>Sorento</option>
+                    <option>Telluride</option>
+                    <option>Rio</option>
+                    <option>Optima</option>
+                    <option>K5</option>
+                    <option>Picanto</option>
+                    <option>Seltos</option>
+                </optgroup>
+
+                <optgroup label="Audi">
+                    <option>A3</option>
+                    <option>A4</option>
+                    <option>A5</option>
+                    <option>A6</option>
+                    <option>A7</option>
+                    <option>A8</option>
+                    <option>Q3</option>
+                    <option>Q5</option>
+                    <option>Q7</option>
+                    <option>Q8</option>
+                    <option>Q2</option>
+                </optgroup>
+
+                <optgroup label="Ford">
+                    <option>Explorer</option>
+                    <option>Edge</option>
+                    <option>Escape</option>
+                    <option>Expedition</option>
+                    <option>Ranger</option>
+                    <option>F-150</option>
+                    <option>Mustang</option>
+                    <option>Everest</option>
+                </optgroup>
+
+                <optgroup label="Nissan">
+                    <option>Altima</option>
+                    <option>Maxima</option>
+                    <option>Sentra</option>
+                    <option>Rogue</option>
+                    <option>Pathfinder</option>
+                    <option>Patrol</option>
+                    <option>Murano</option>
+                    <option>Navara</option>
+                    <option>Armada</option>
+                </optgroup>
+
+                <optgroup label="Volkswagen">
+                    <option>Golf</option>
+                    <option>Passat</option>
+                    <option>Tiguan</option>
+                    <option>Touareg</option>
+                    <option>Jetta</option>
+                    <option>Atlas</option>
+                    <option>Polo</option>
+                </optgroup>
+            </select>
+
+
+            <label>Year</label>
+            <input type="number" id="year" required>
+
+            <label>Price</label>
+            <input type="number" id="price" required>
+
+            <label>Condition</label>
+            <select id="condition" required>
+                <option value="">Select condition</option>
+                <option value="New">New</option>
+                <option value="Foreign Used">Foreign Used</option>
+                <option value="Nigerian Used">Nigerian Used</option>
+            </select>
+
+            <label>Description</label>
+            <textarea id="description" rows="4"></textarea>
+
+            <label>Mileage (km)</label>
+            <input type="number" id="mileage" min="0" required>
+
+            <label>Transmission</label>
+            <select id="transmission" required>
+                <option value="">Select transmission</option>
+                <option value="Automatic">Automatic</option>
+                <option value="Manual">Manual</option>
+            </select>
+
+            <label>Availability</label>
+            <select id="availability" required>
+                <option value="Available">Available</option>
+                <option value="Sold">Sold</option>
+            </select>
+
+            <label>Vehicle Image</label>
+            <input type="file" id="bdrautosvehicle" accept="image/*" required>
+
+            <button type="submit">Save Vehicle</button>
+        </form>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js"></script>
+    <script src="supabase.js"></script>
+    <script src="add-vehicle.js"></script>
+</body>
+</html>
