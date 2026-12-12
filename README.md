@@ -6,6 +6,9 @@ BDR Autos is a modern, responsive automobile dealership website designed to show
 
 The platform includes a public-facing website and a secure administration dashboard for managing vehicle inventory.
 
+## 🌐 Live Website
+
+[Visit BDR Autos](https://main.d1j59duzvf15k0.amplifyapp.com/)
 ---
 
 ## 📌 Project Overview
